@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+yt-dlp
+boto3
+python-dotenv
+httpx
+python-multipart
+assemblyai
+requests
+anthropic
+mangum
